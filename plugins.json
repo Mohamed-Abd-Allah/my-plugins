@@ -1,0 +1,23 @@
+[
+    {
+        "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Korduene_Logo.png",
+        "fileHash": "sha256-708932365163d0a3ff4f429898fb4b698e96871b71373d8a26cd2f578ed34ce9",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/Mohamed-Abd-Allah/my-plugins",
+        "fileSize": 15144,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Cloudburst",
+            "Luna712"
+        ],
+        "tvTypes": [
+            "Movie"
+        ],
+        "version": 1,
+        "internalName": "ExampleProvider",
+        "description": "Lorem ipsum",
+        "url": "https://raw.githubusercontent.com/Mohamed-Abd-Allah/my-plugins/builds/ExampleProvider.cs3",
+        "name": "ExampleProvider"
+    }
+]
