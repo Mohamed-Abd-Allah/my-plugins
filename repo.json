@@ -1,0 +1,8 @@
+{
+  "name": "Mohamed Plugins",
+  "description": "Internet Archive",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/Mohamed-Abd-Allah/my-plugins/builds/plugins.json"
+  ]
+}
